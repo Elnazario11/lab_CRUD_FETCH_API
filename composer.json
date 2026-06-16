@@ -1,0 +1,18 @@
+{
+    "name": "odage/lab_crud_fetch_api",
+    "description": "Laboratorio de API CRUD con JWT y seguridad",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Odage\\LabCrudFetchApi\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "PHP"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^7.1"
+    }
+}
